@@ -1,6 +1,6 @@
 # Features List / MVP
 
-## The List (Capstone VIP Table App)
+## The List (VIP Table App)
 
 ### Clubs
 
